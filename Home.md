@@ -3,5 +3,3 @@
 ![screenshots](https://github.com/YiiGuxing/TranslationPlugin/blob/master/images/screenshots.gif)
 
 ![截图1](https://github.com/YiiGuxing/TranslationPlugin/blob/master/images/0.png)
-
-![截图2](https://github.com/YiiGuxing/TranslationPlugin/blob/master/images/1.png)
