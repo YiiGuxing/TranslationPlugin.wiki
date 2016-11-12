@@ -1,1 +1,0 @@
-![Settings](https://raw.githubusercontent.com/YiiGuxing/TranslationPlugin/master/images/4.png)
