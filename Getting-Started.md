@@ -1,4 +1,4 @@
-[![Getting Started][badge:get-started-en]][get-started-en]
+[![Get Started][badge:get-started-en]][get-started-en]
 [![开始使用][badge:get-started-zh]][get-started-zh]
 [![はじめに][badge:get-started-jp]][get-started-ja]
 [![시작하기][badge:get-started-ko]][get-started-ko]
